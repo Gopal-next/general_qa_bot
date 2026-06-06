@@ -3,6 +3,7 @@ venv/
 .venv/
 temp_uploads/
 .chroma/
+.gardio
 chroma/
 __pycache__/
 *.pyc

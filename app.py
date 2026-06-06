@@ -27,11 +27,6 @@ from rag.retriever import retriever_qa
 
 # Fix for local development stability
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
-import os
-# Force ChromaDB to completely skip the posthog tracking module initialization
-os.environ["ANONYMIZED_TELEMETRY"] = "False"
-os.environ["CHROMA_TELEMETRY_TRANSFORM"] = "False"
-os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 
 # Configure clean layout constraints
 st.set_page_config(page_title="AI Document Assistant", page_icon="📝", layout="centered")
