@@ -1,26 +1,3 @@
-# # Create Gradio interface
-
-
-# import gradio as gr
-# from rag.retriever import retriever_qa
-
-# import os
-# os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
-# rag_application = gr.Interface(
-#     fn=retriever_qa,
-#     flagging_mode="never",
-#     inputs=[
-#         gr.File(label="Upload PDF File", file_count="single", file_types=['.pdf'], type="filepath"),  # Drag and drop file upload
-#         gr.Textbox(label="Input Query", lines=2, placeholder="Type your question here...")
-#     ],
-#     outputs=gr.Textbox(label="Output"),
-#     title="RAG Chatbot",
-#     description="Upload a PDF document and ask any question. The chatbot will try to answer using the provided document."
-# )
-
-# # rag_application.launch(server_name="0.0.0.0", server_port=7860, share=True)
-# rag_application.launch()
-
 import os
 import streamlit as st
 from rag.retriever import retriever_qa
@@ -31,7 +8,7 @@ os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 # Configure clean layout constraints
 st.set_page_config(page_title="AI Document Assistant", page_icon="📝", layout="centered")
 
-st.title("📝 AI Document Assistant")
+st.title("AI Document Assistant")
 st.caption("Powered by Streamlit & Google Gemini 2.5 Flash")
 st.markdown("---")
 
