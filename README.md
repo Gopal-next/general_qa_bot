@@ -1,6 +1,8 @@
 # 📝 AI Document Assistant (RAG Chatbot)
 
-A production-ready Retrieval-Augmented Generation (RAG) application that allows users to upload a PDF document and have an interactive, context-aware chat about its contents. Powered by a **Streamlit** user interface and the **Google Gemini 2.5 Flash** model via LangChain.
+A high-performance Retrieval-Augmented Generation (RAG) conversational pipeline that enables secure, context-aware semantic interrogation of complex PDF documents. 
+
+Built with a decoupled architectural mindset using **LangChain**, the system leverages **Google Gemini 2.5 Flash** for advanced contextual reasoning and **ChromaDB** for optimized vector space indexing. The entire workflow is wrapped in a highly responsive, state-managed **Streamlit** user interface.
 
 ## 🚀 Features
 * **PDF Ingestion**: Automatically loads, extracts, and splits textual contents from PDFs.
