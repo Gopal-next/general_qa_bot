@@ -1,0 +1,8 @@
+.env
+venv/
+.venv/
+temp_uploads/
+.chroma/
+chroma/
+__pycache__/
+*.pyc
