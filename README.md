@@ -73,5 +73,4 @@ QA Bot/
 ├── app.py              # Main Streamlit application entry point
 └── README.md           # Project documentation
 
-
-<img width="598" height="840" alt="Recording 2026-06-08 114936" src="https://github.com/user-attachments/assets/e567de5a-0ae6-469b-bd10-1733f4fe2ae7" />
+Demo Link - https://github.com/user-attachments/assets/e567de5a-0ae6-469b-bd10-1733f4fe2ae7
